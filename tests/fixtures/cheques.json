@@ -1,0 +1,13 @@
+{
+ "_note": "raw tree from example/output/cheques.json",
+ "tree": {
+  "1": {
+   "1": null,
+   "2": "fWPGW5VfVR7lyiLBdHzAWXbYAnZg2fRLRMFH"
+  },
+  "2": {
+   "1": "10",
+   "2": "1"
+  }
+ }
+}

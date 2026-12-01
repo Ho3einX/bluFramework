@@ -1,0 +1,77 @@
+{
+ "_note": "raw tree from example/output/cashback_categories.json",
+ "tree": {
+  "1": {
+   "1": null,
+   "2": "yYGdNncdmU3Np7Y0GEGOr3xAadSeE3rvGq2z"
+  },
+  "3": [
+   {
+    "1": {
+     "6": null
+    },
+    "2": {
+     "1": "خرید روزانه",
+     "3": {
+      "1": {
+       "1": "https://dl3.sdb247.com"
+      },
+      "2": {
+       "2": "https://dl.sdb247.com/images/cashback/category/Daily/Lightpng1.png",
+       "3": "https://dl.sdb247.com/images/cashback/category/Daily/Lightpng1.png",
+       "4": "https://dl.sdb247.com/images/cashback/category/Daily/Lightpng1.png",
+       "5": "https://dl.sdb247.com/images/cashback/category/Daily/Lightpng1.png",
+       "6": "https://dl.sdb247.com/images/cashback/category/Daily/Lightpng1.png"
+      },
+      "3": "https://dl.sdb247.com/images/cashback/category/Daily/Lightsvg1.svg",
+      "4": "https://dl.sdb247.com/images/cashback/category/Daily/Lightpdf1.pdf"
+     }
+    }
+   },
+   {
+    "1": {
+     "b64": "wQ=="
+    },
+    "2": {
+     "1": "کافه و رستوران",
+     "3": {
+      "1": {
+       "1": "https://dl3.sdb247.com"
+      },
+      "2": {
+       "2": "https://dl.sdb247.com/images/cashback/category/Restaurant/Lightpng1.png",
+       "3": "https://dl.sdb247.com/images/cashback/category/Restaurant/Lightpng1.png",
+       "4": "https://dl.sdb247.com/images/cashback/category/Restaurant/Lightpng1.png",
+       "5": "https://dl.sdb247.com/images/cashback/category/Restaurant/Lightpng1.png",
+       "6": "https://dl.sdb247.com/images/cashback/category/Restaurant/Lightpng1.png"
+      },
+      "3": "https://dl.sdb247.com/images/cashback/category/Restaurant/Lightsvg1.svg",
+      "4": "https://dl.sdb247.com/images/cashback/category/Restaurant/Lightpdf1.pdf"
+     }
+    }
+   },
+   {
+    "1": {
+     "b64": "dw=="
+    },
+    "2": {
+     "1": "زیبایی و سلامت",
+     "3": {
+      "1": {
+       "1": "https://dl3.sdb247.com"
+      },
+      "2": {
+       "2": "https://dl.sdb247.com/images/cashback/category/Health/Lightpng1.png",
+       "3": "https://dl.sdb247.com/images/cashback/category/Health/Lightpng1.png",
+       "4": "https://dl.sdb247.com/images/cashback/category/Health/Lightpng1.png",
+       "5": "https://dl.sdb247.com/images/cashback/category/Health/Lightpng1.png",
+       "6": "https://dl.sdb247.com/images/cashback/category/Health/Lightpng1.png"
+      },
+      "3": "https://dl.sdb247.com/images/cashback/category/Health/Lightsvg1.svg",
+      "4": "https://dl.sdb247.com/images/cashback/category/Health/Lightpdf1.pdf"
+     }
+    }
+   }
+  ]
+ }
+}

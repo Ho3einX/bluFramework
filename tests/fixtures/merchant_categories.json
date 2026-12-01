@@ -1,0 +1,310 @@
+{
+ "_note": "raw tree from example/output/transactions_categories.json",
+ "tree": {
+  "1": {
+   "1": null
+  },
+  "2": [
+   {
+    "1": "100",
+    "3": "خرید روزانه",
+    "6": {
+     "1": {
+      "1": "https://dl3.sdb247.com"
+     },
+     "2": {
+      "2": "/images/merchant-category/light/100/png/100.png",
+      "3": "/images/merchant-category/light/100/png/100.png",
+      "4": "/images/merchant-category/light/100/png/100.png",
+      "5": "/images/merchant-category/light/100/png/100.png",
+      "6": "/images/merchant-category/light/100/png/100.png"
+     },
+     "3": "/images/merchant-category/light/100/svg/100.svg",
+     "4": "/images/merchant-category/light/100/pdf/100.pdf",
+     "7": {
+      "1": {
+       "1": "https://dl3.sdb247.com"
+      },
+      "2": {
+       "2": "/images/merchant-category/dark/100/png/100.png",
+       "3": "/images/merchant-category/dark/100/png/100.png",
+       "4": "/images/merchant-category/dark/100/png/100.png",
+       "5": "/images/merchant-category/dark/100/png/100.png",
+       "6": "/images/merchant-category/dark/100/png/100.png"
+      },
+      "3": "/images/merchant-category/dark/100/svg/100.svg",
+      "4": "/images/merchant-category/dark/100/pdf/100.pdf"
+     }
+    },
+    "7": {
+     "3": {
+      "2": {
+       "1": {
+        "1": {
+         "b64": "pmylT3Dx9qg="
+        },
+        "2": {
+         "b64": "KQ0+BZpVHR8="
+        },
+        "3": {
+         "b64": "RxO9rvDk+Xo="
+        },
+        "4": {
+         "1": {
+          "b64": "pmylT3Dx9qg="
+         }
+        }
+       }
+      }
+     },
+     "5": {
+      "2": {
+       "1": {
+        "1": {
+         "b64": "pmylT3Dx9qg="
+        },
+        "2": {
+         "b64": "TnVvdKrEthY="
+        },
+        "3": {
+         "b64": "h0BXIvvQ4Fw="
+        },
+        "4": {
+         "1": {
+          "b64": "pmylT3Dx9qg="
+         }
+        }
+       }
+      }
+     },
+     "11": {
+      "2": {
+       "1": {
+        "1": {
+         "b64": "kCzgYCEObsg="
+        },
+        "2": {
+         "b64": "UM+xPdvXFfs="
+        },
+        "3": {
+         "b64": "ishAjgdTZZk="
+        },
+        "4": {
+         "1": {
+          "b64": "pmylT3Dx9qg="
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "1": "150",
+    "3": "کافه و رستوران",
+    "6": {
+     "1": {
+      "1": "https://dl3.sdb247.com"
+     },
+     "2": {
+      "2": "/images/merchant-category/light/150/png/150.png",
+      "3": "/images/merchant-category/light/150/png/150.png",
+      "4": "/images/merchant-category/light/150/png/150.png",
+      "5": "/images/merchant-category/light/150/png/150.png",
+      "6": "/images/merchant-category/light/150/png/150.png"
+     },
+     "3": "/images/merchant-category/light/150/svg/150.svg",
+     "4": "/images/merchant-category/light/150/pdf/150.pdf",
+     "7": {
+      "1": {
+       "1": "https://dl3.sdb247.com"
+      },
+      "2": {
+       "2": "/images/merchant-category/dark/150/png/150.png",
+       "3": "/images/merchant-category/dark/150/png/150.png",
+       "4": "/images/merchant-category/dark/150/png/150.png",
+       "5": "/images/merchant-category/dark/150/png/150.png",
+       "6": "/images/merchant-category/dark/150/png/150.png"
+      },
+      "3": "/images/merchant-category/dark/150/svg/150.svg",
+      "4": "/images/merchant-category/dark/150/pdf/150.pdf"
+     }
+    },
+    "7": {
+     "3": {
+      "2": {
+       "1": {
+        "1": {
+         "b64": "pmylT3Dx9qg="
+        },
+        "2": {
+         "b64": "KQ0+BZpVHR8="
+        },
+        "3": {
+         "b64": "RxO9rvDk+Xo="
+        },
+        "4": {
+         "1": {
+          "b64": "pmylT3Dx9qg="
+         }
+        }
+       }
+      }
+     },
+     "5": {
+      "2": {
+       "1": {
+        "1": {
+         "b64": "pmylT3Dx9qg="
+        },
+        "2": {
+         "3": {
+          "3": {
+           "3": {
+            "b64": "osA="
+           }
+          }
+         }
+        },
+        "3": {
+         "b64": "plQSX8U7t1A="
+        },
+        "4": {
+         "1": {
+          "b64": "pmylT3Dx9qg="
+         }
+        }
+       }
+      }
+     },
+     "11": {
+      "2": {
+       "1": {
+        "1": {
+         "b64": "kCzgYCEObsg="
+        },
+        "2": {
+         "b64": "UM+xPdvXFfs="
+        },
+        "3": {
+         "b64": "ishAjgdTZZk="
+        },
+        "4": {
+         "1": {
+          "b64": "pmylT3Dx9qg="
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "1": "200",
+    "3": "زیبایی و سلامت",
+    "6": {
+     "1": {
+      "1": "https://dl3.sdb247.com"
+     },
+     "2": {
+      "2": "/images/merchant-category/light/200/png/200.png",
+      "3": "/images/merchant-category/light/200/png/200.png",
+      "4": "/images/merchant-category/light/200/png/200.png",
+      "5": "/images/merchant-category/light/200/png/200.png",
+      "6": "/images/merchant-category/light/200/png/200.png"
+     },
+     "3": "/images/merchant-category/light/200/svg/200.svg",
+     "4": "/images/merchant-category/light/200/pdf/200.pdf",
+     "7": {
+      "1": {
+       "1": "https://dl3.sdb247.com"
+      },
+      "2": {
+       "2": "/images/merchant-category/dark/200/png/200.png",
+       "3": "/images/merchant-category/dark/200/png/200.png",
+       "4": "/images/merchant-category/dark/200/png/200.png",
+       "5": "/images/merchant-category/dark/200/png/200.png",
+       "6": "/images/merchant-category/dark/200/png/200.png"
+      },
+      "3": "/images/merchant-category/dark/200/svg/200.svg",
+      "4": "/images/merchant-category/dark/200/pdf/200.pdf"
+     }
+    },
+    "7": {
+     "3": {
+      "2": {
+       "1": {
+        "1": {
+         "b64": "RxO9rvDk+Xo="
+        },
+        "2": {
+         "b64": "id+90dmjt3I="
+        },
+        "3": {
+         "b64": "dvrmRfy8uNg="
+        },
+        "4": {
+         "1": {
+          "b64": "pmylT3Dx9qg="
+         }
+        }
+       }
+      }
+     },
+     "5": {
+      "2": {
+       "1": {
+        "1": {
+         "b64": "SDmKj6Qt4cE="
+        },
+        "2": {
+         "2": {
+          "2": {
+           "2": {
+            "b64": "i5E="
+           }
+          }
+         }
+        },
+        "3": {
+         "15": {
+          "15": {
+           "15": {
+            "b64": "CVelvEI="
+           }
+          }
+         }
+        },
+        "4": {
+         "1": {
+          "b64": "pmylT3Dx9qg="
+         }
+        }
+       }
+      }
+     },
+     "11": {
+      "2": {
+       "1": {
+        "1": {
+         "b64": "kCzgYCEObsg="
+        },
+        "2": {
+         "b64": "UM+xPdvXFfs="
+        },
+        "3": {
+         "b64": "ishAjgdTZZk="
+        },
+        "4": {
+         "1": {
+          "b64": "pmylT3Dx9qg="
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  ]
+ }
+}

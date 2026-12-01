@@ -1,0 +1,135 @@
+{
+ "_note": "transfers_create.json result (raw tree)",
+ "tree": {
+  "2": "\n$a765ab5d-02c6-4002-a598-4859e6d52802",
+  "3": {
+   "1": "346788114466",
+   "3": "رسید",
+   "5": {
+    "1": {
+     "1": {
+      "1": "0212108610197279",
+      "15": "‎۰۲۱۲  ۱۰۸۶  ۱۰۱۹  ۷۲۷۹"
+     },
+     "2": {
+      "1": " نام نمونه ",
+      "3": {
+       "1": {
+        "1": "https://dl.sdb247.com"
+       },
+       "2": {
+        "2": "/images/avatar/blu/light/unknown/png/unknown.png?v=87657f9",
+        "3": "/images/avatar/blu/light/unknown/png/unknown.png?v=87657f9",
+        "4": "/images/avatar/blu/light/unknown/png/unknown.png?v=87657f9",
+        "5": "/images/avatar/blu/light/unknown/png/unknown.png?v=87657f9",
+        "6": "/images/avatar/blu/light/unknown/png/unknown.png?v=87657f9"
+       },
+       "7": {
+        "1": {
+         "1": "https://dl.sdb247.com"
+        },
+        "2": {
+         "2": "/images/avatar/blu/dark/unknown/png/unknown.png?v=14aca6f",
+         "3": "/images/avatar/blu/dark/unknown/png/unknown.png?v=14aca6f",
+         "4": "/images/avatar/blu/dark/unknown/png/unknown.png?v=14aca6f",
+         "5": "/images/avatar/blu/dark/unknown/png/unknown.png?v=14aca6f",
+         "6": "/images/avatar/blu/dark/unknown/png/unknown.png?v=14aca6f"
+        }
+       }
+      }
+     },
+     "4": {
+      "1": "بانک ملت",
+      "3": {
+       "1": {
+        "1": "https://dl.sdb247.com"
+       },
+       "2": {
+        "2": "/images/bank/light/mellat/png/mellat.png",
+        "3": "/images/bank/light/mellat/png/mellat.png",
+        "4": "/images/bank/light/mellat/png/mellat.png",
+        "5": "/images/bank/light/mellat/png/mellat.png",
+        "6": "/images/bank/light/mellat/png/mellat.png"
+       },
+       "3": "/images/bank/light/mellat/svg/mellat.svg",
+       "4": "/images/bank/light/mellat/pdf/mellat.pdf",
+       "7": {
+        "1": {
+         "1": "https://dl.sdb247.com"
+        },
+        "2": {
+         "2": "/images/bank/dark/mellat/png/mellat.png",
+         "3": "/images/bank/dark/mellat/png/mellat.png",
+         "4": "/images/bank/dark/mellat/png/mellat.png",
+         "5": "/images/bank/dark/mellat/png/mellat.png",
+         "6": "/images/bank/dark/mellat/png/mellat.png"
+        },
+        "3": "/images/bank/dark/mellat/svg/mellat.svg",
+        "4": "/images/bank/dark/mellat/pdf/mellat.pdf"
+       }
+      }
+     }
+    },
+    "2": {
+     "1": {
+      "1": "1000",
+      "15": "۱٬۰۰۰"
+     },
+     "2": {
+      "1": "IRR",
+      "15": "ریال"
+     },
+     "15": "۱٬۰۰۰ ریال"
+    },
+    "14": "مبلغ انتقال"
+   },
+   "6": {
+    "1": "1",
+    "2": "انتقال موفق"
+   },
+   "8": [
+    {
+     "1": "زمان",
+     "2": "۱۴:۱۸ پنجشنبه، ۷ آبان ۱۴۰۵"
+    },
+    {
+     "1": "انتقال دهنده",
+     "2": "نام نمونه"
+    },
+    {
+     "1": "روش انتقال",
+     "2": "کارت به کارت"
+    }
+   ],
+   "12": {
+    "1": {
+     "1": "https://dl.sdb247.com"
+    },
+    "2": {
+     "2": "/images/receipt-footer-image/blu/light/blutransfer/png/blutransfer.png?v=13464cf",
+     "3": "/images/receipt-footer-image/blu/light/blutransfer/png/blutransfer.png?v=13464cf",
+     "4": "/images/receipt-footer-image/blu/light/blutransfer/png/blutransfer.png?v=13464cf",
+     "5": "/images/receipt-footer-image/blu/light/blutransfer/png/blutransfer.png?v=13464cf",
+     "6": "/images/receipt-footer-image/blu/light/blutransfer/png/blutransfer.png?v=13464cf"
+    },
+    "3": "/images/receipt-footer-image/blu/light/blutransfer/svg/blutransfer.svg?v=df980de",
+    "4": "/images/receipt-footer-image/blu/light/blutransfer/pdf/blutransfer.pdf?v=aa445e4",
+    "7": {
+     "1": {
+      "1": "https://dl.sdb247.com"
+     },
+     "2": {
+      "2": "/images/receipt-footer-image/blu/dark/blutransfer/png/blutransfer.png?v=12be27f",
+      "3": "/images/receipt-footer-image/blu/dark/blutransfer/png/blutransfer.png?v=12be27f",
+      "4": "/images/receipt-footer-image/blu/dark/blutransfer/png/blutransfer.png?v=12be27f",
+      "5": "/images/receipt-footer-image/blu/dark/blutransfer/png/blutransfer.png?v=12be27f",
+      "6": "/images/receipt-footer-image/blu/dark/blutransfer/png/blutransfer.png?v=12be27f"
+     },
+     "3": "/images/receipt-footer-image/blu/dark/blutransfer/svg/blutransfer.svg?v=ab2000e",
+     "4": "/images/receipt-footer-image/blu/dark/blutransfer/pdf/blutransfer.pdf?v=b5cc367"
+    }
+   },
+   "15": "بلو\nانتقال کارت به کارت نام نمونه\nسپرده: ‎۰۵۸۸  ۶۰** ****  ۹۷۷۸\nمبلغ: ۱٬۰۰۰ ریال\nتاریخ: ۱۴:۱۸ پنجشنبه، ۷ آبان ۱۴۰۵\nواریز به: ‎۰۲۱۲۱۰۸۶۱۰۱۹۷۲۷۹\nبه نام  نام نمونه \nشماره مرجع: ۳۴۶۷۸۸۱۱۴۴۶۶"
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "_note": "raw tree from example/output/banners.json",
+ "tree": {
+  "3": [
+   {
+    "3": "\n7https://app.blubank.com/navigate?page=settings/referral",
+    "4": {
+     "1": {
+      "1": "https://dl.sdb247.com"
+     },
+     "2": {
+      "2": "/images/banner/2957699054291Ref300.png",
+      "3": "/images/banner/2957699054291Ref300.png",
+      "4": "/images/banner/2957699054291Ref300.png",
+      "5": "/images/banner/2957699054291Ref300.png",
+      "6": "/images/banner/2957699054291Ref300.png"
+     }
+    },
+    "5": "Ref300"
+   },
+   {
+    "3": "\n0https://app.blubank.com/navigate?page=inbox/list",
+    "4": {
+     "1": {
+      "1": "https://dl.sdb247.com"
+     },
+     "2": {
+      "2": "/images/banner/4805535870292Biz in retail 2.png",
+      "3": "/images/banner/4805535870292Biz in retail 2.png",
+      "4": "/images/banner/4805535870292Biz in retail 2.png",
+      "5": "/images/banner/4805535870292Biz in retail 2.png",
+      "6": "/images/banner/4805535870292Biz in retail 2.png"
+     }
+    },
+    "5": "Biz_in_blu"
+   },
+   {
+    "3": "\n0https://app.blubank.com/navigate?page=inbox/list",
+    "4": {
+     "1": {
+      "1": "https://dl.sdb247.com"
+     },
+     "2": {
+      "2": "/images/banner/3996923874358fix income.png",
+      "3": "/images/banner/3996923874358fix income.png",
+      "4": "/images/banner/3996923874358fix income.png",
+      "5": "/images/banner/3996923874358fix income.png",
+      "6": "/images/banner/3996923874358fix income.png"
+     }
+    }
+   }
+  ]
+ }
+}

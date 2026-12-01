@@ -50,6 +50,7 @@ include = ["src/blupy", "tests", "docs", "examples", "README.md", "CHANGELOG.md"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
 testpaths = ["tests"]
 markers = ["live: read-only tests against the real gateway, opt-in with BLUPY_LIVE=1"]
 

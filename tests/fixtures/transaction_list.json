@@ -1,0 +1,418 @@
+{
+ "_note": "raw tree from example/output/transactions.json",
+ "tree": {
+  "1": {
+   "1": null,
+   "2": {
+    "b64": "COaIW6uFA8yj2RkVCrP+5g=="
+   }
+  },
+  "3": [
+   {
+    "1": "6C5WKgjgwLD2p5Q9KFgOpvPKMqHvn1Go4L1DVNcKVecDdXk8jRMLKFxJMiLx81CUXplgUtyGEYptt7HJQL8=",
+    "2": {
+     "1": {
+      "1": "o7JYXi48w8HcrvZXgaqSZ7L8bv",
+      "2": {
+       "1": "SABCIRTHBLU",
+       "2": {
+        "1": {
+         "1": "https://dl3.sdb247.com"
+        },
+        "3": "/images/bank/light/blubank/svg/blubank.svg?version=1",
+        "4": "/images/bank/light/blubank/pdf/blubank.pdf?version=1",
+        "7": {
+         "1": {
+          "1": "https://dl3.sdb247.com"
+         },
+         "3": "/images/bank/dark/blubank/svg/blubank.svg?version=1",
+         "4": "/images/bank/dark/blubank/pdf/blubank.pdf?version=1"
+        }
+       },
+       "15": "بلو"
+      },
+      "14": "IR - 75 6805 3030 1412 0608 5023 43",
+      "15": "IR - ۷۵ ۶۸۰۵ ۳۰۳۰ ۱۴۱۲ ۰۶۰۸ ۵۰۲۳ ۴۳"
+     }
+    },
+    "3": {
+     "1": {
+      "1": {
+       "1": "https://dl3.sdb247.com"
+      },
+      "2": {
+       "2": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+       "3": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+       "4": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+       "5": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+       "6": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png"
+      },
+      "3": "/images/transaction-icon/light-dark/remittance-transfer/svg/remittance-transfer.svg",
+      "4": "/images/transaction-icon/light-dark/remittance-transfer/pdf/remittance-transfer.pdf",
+      "7": {
+       "1": {
+        "1": "https://dl3.sdb247.com"
+       },
+       "2": {
+        "2": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+        "3": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+        "4": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+        "5": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+        "6": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png"
+       },
+       "3": "/images/transaction-icon/light-dark/remittance-transfer/svg/remittance-transfer.svg",
+       "4": "/images/transaction-icon/light-dark/remittance-transfer/pdf/remittance-transfer.pdf"
+      }
+     },
+     "2": "انتقال به کارت"
+    },
+    "4": {
+     "1": {
+      "1": {
+       "1": "1000.0",
+       "15": "۱٬۰۰۰"
+      },
+      "2": {
+       "1": "IRR",
+       "15": "ریال"
+      },
+      "15": "۱٬۰۰۰ ریال"
+     },
+     "2": {
+      "1": {
+       "1": "145021.0",
+       "15": "۱۴۵٬۰۲۱"
+      },
+      "2": {
+       "1": "IRR",
+       "15": "ریال"
+      },
+      "15": "۱۴۵٬۰۲۱ ریال"
+     }
+    },
+    "5": {
+     "1": {
+      "1": {
+       "1": "6531406941",
+       "2": "263000000"
+      },
+      "2": {
+       "1": "۱۴۰۵/۸/۷",
+       "2": "۷ آبان ۱۴۰۵",
+       "3": "۷ آبان ۱۴۰۵",
+       "4": "پنجشنبه، ۷ آبان ۱۴۰۵",
+       "11": "امروز",
+       "12": "پنجشنبه، ۷ آبان ۱۴۰۵",
+       "14": "۱۴۰۵/۰۸"
+      },
+      "3": {
+       "1": "۱۲:۳۰",
+       "2": "۱۲:۳۰:۲۵",
+       "3": "۱۲:۳۰:۲۵ (‎+۳:۳۰ گرینویچ)",
+       "4": "۱۲:۳۰:۲۵ (وقت عادی ایران)"
+      }
+     },
+     "2": {
+      "1": {
+       "1": "6531406941",
+       "2": "263000000"
+      },
+      "2": {
+       "1": "۱۴۰۵/۸/۷",
+       "2": "۷ آبان ۱۴۰۵",
+       "3": "۷ آبان ۱۴۰۵",
+       "4": "پنجشنبه، ۷ آبان ۱۴۰۵",
+       "11": "امروز",
+       "12": "پنجشنبه، ۷ آبان ۱۴۰۵",
+       "14": "۱۴۰۵/۰۸"
+      },
+      "3": {
+       "1": "۱۲:۳۰",
+       "2": "۱۲:۳۰:۲۵",
+       "3": "۱۲:۳۰:۲۵ (‎+۳:۳۰ گرینویچ)",
+       "4": "۱۲:۳۰:۲۵ (وقت عادی ایران)"
+      }
+     }
+    },
+    "6": {
+     "1": "1",
+     "15": "بدهکار"
+    },
+    "7": {
+     "1": "1"
+    },
+    "21": "W61PHFierOjJ6xXpQrQeQ0gXPc6cCZ=="
+   },
+   {
+    "1": "fMfNryZqGuTqbClUe2iL1Mc4GBPAeOB6kRi32E0njmVR7Jsfwolg8XEv83q1JZmiSi5BQ4DBoNjforKAKwR=",
+    "2": {
+     "1": {
+      "1": "o7JYXi48w8HcrvZXgaqSZ7L8bv",
+      "2": {
+       "1": "SABCIRTHBLU",
+       "2": {
+        "1": {
+         "1": "https://dl3.sdb247.com"
+        },
+        "3": "/images/bank/light/blubank/svg/blubank.svg?version=1",
+        "4": "/images/bank/light/blubank/pdf/blubank.pdf?version=1",
+        "7": {
+         "1": {
+          "1": "https://dl3.sdb247.com"
+         },
+         "3": "/images/bank/dark/blubank/svg/blubank.svg?version=1",
+         "4": "/images/bank/dark/blubank/pdf/blubank.pdf?version=1"
+        }
+       },
+       "15": "بلو"
+      },
+      "14": "IR - 75 6805 3030 1412 0608 5023 43",
+      "15": "IR - ۷۵ ۶۸۰۵ ۳۰۳۰ ۱۴۱۲ ۰۶۰۸ ۵۰۲۳ ۴۳"
+     }
+    },
+    "3": {
+     "1": {
+      "1": {
+       "1": "https://dl3.sdb247.com"
+      },
+      "2": {
+       "2": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+       "3": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+       "4": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+       "5": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+       "6": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png"
+      },
+      "3": "/images/transaction-icon/light-dark/remittance-transfer/svg/remittance-transfer.svg",
+      "4": "/images/transaction-icon/light-dark/remittance-transfer/pdf/remittance-transfer.pdf",
+      "7": {
+       "1": {
+        "1": "https://dl3.sdb247.com"
+       },
+       "2": {
+        "2": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+        "3": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+        "4": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+        "5": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+        "6": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png"
+       },
+       "3": "/images/transaction-icon/light-dark/remittance-transfer/svg/remittance-transfer.svg",
+       "4": "/images/transaction-icon/light-dark/remittance-transfer/pdf/remittance-transfer.pdf"
+      }
+     },
+     "2": "انتقال به کارت"
+    },
+    "4": {
+     "1": {
+      "1": {
+       "1": "1000.0",
+       "15": "۱٬۰۰۰"
+      },
+      "2": {
+       "1": "IRR",
+       "15": "ریال"
+      },
+      "15": "۱٬۰۰۰ ریال"
+     },
+     "2": {
+      "1": {
+       "1": "157021.0",
+       "15": "۱۵۷٬۰۲۱"
+      },
+      "2": {
+       "1": "IRR",
+       "15": "ریال"
+      },
+      "15": "۱۵۷٬۰۲۱ ریال"
+     }
+    },
+    "5": {
+     "1": {
+      "1": {
+       "1": "0195521940",
+       "2": "855000000"
+      },
+      "2": {
+       "1": "۱۴۰۵/۸/۷",
+       "2": "۷ آبان ۱۴۰۵",
+       "3": "۷ آبان ۱۴۰۵",
+       "4": "پنجشنبه، ۷ آبان ۱۴۰۵",
+       "11": "امروز",
+       "12": "پنجشنبه، ۷ آبان ۱۴۰۵",
+       "14": "۱۴۰۵/۰۸"
+      },
+      "3": {
+       "1": "۱۰:۰۳",
+       "2": "۱۰:۰۳:۳۱",
+       "3": "۱۰:۰۳:۳۱ (‎+۳:۳۰ گرینویچ)",
+       "4": "۱۰:۰۳:۳۱ (وقت عادی ایران)"
+      }
+     },
+     "2": {
+      "1": {
+       "1": "0195521940",
+       "2": "855000000"
+      },
+      "2": {
+       "1": "۱۴۰۵/۸/۷",
+       "2": "۷ آبان ۱۴۰۵",
+       "3": "۷ آبان ۱۴۰۵",
+       "4": "پنجشنبه، ۷ آبان ۱۴۰۵",
+       "11": "امروز",
+       "12": "پنجشنبه، ۷ آبان ۱۴۰۵",
+       "14": "۱۴۰۵/۰۸"
+      },
+      "3": {
+       "1": "۱۰:۰۳",
+       "2": "۱۰:۰۳:۳۱",
+       "3": "۱۰:۰۳:۳۱ (‎+۳:۳۰ گرینویچ)",
+       "4": "۱۰:۰۳:۳۱ (وقت عادی ایران)"
+      }
+     }
+    },
+    "6": {
+     "1": "1",
+     "15": "بدهکار"
+    },
+    "7": {
+     "1": "1"
+    },
+    "21": "66c0wOG0ZJNEWca1EuHqpUfMdt4fRH=="
+   },
+   {
+    "1": "6C5WKgjgwLD2p5Q9KFgOpvPKMqHvn1Go4L1DVNcKVecDdXk8jRMLKFxJMiLx81CUXplgUtyGEYptt7HJQL8=",
+    "2": {
+     "1": {
+      "1": "o7JYXi48w8HcrvZXgaqSZ7L8bv",
+      "2": {
+       "1": "SABCIRTHBLU",
+       "2": {
+        "1": {
+         "1": "https://dl3.sdb247.com"
+        },
+        "3": "/images/bank/light/blubank/svg/blubank.svg?version=1",
+        "4": "/images/bank/light/blubank/pdf/blubank.pdf?version=1",
+        "7": {
+         "1": {
+          "1": "https://dl3.sdb247.com"
+         },
+         "3": "/images/bank/dark/blubank/svg/blubank.svg?version=1",
+         "4": "/images/bank/dark/blubank/pdf/blubank.pdf?version=1"
+        }
+       },
+       "15": "بلو"
+      },
+      "14": "IR - 75 6805 3030 1412 0608 5023 43",
+      "15": "IR - ۷۵ ۶۸۰۵ ۳۰۳۰ ۱۴۱۲ ۰۶۰۸ ۵۰۲۳ ۴۳"
+     }
+    },
+    "3": {
+     "1": {
+      "1": {
+       "1": "https://dl3.sdb247.com"
+      },
+      "2": {
+       "2": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+       "3": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+       "4": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+       "5": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+       "6": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png"
+      },
+      "3": "/images/transaction-icon/light-dark/remittance-transfer/svg/remittance-transfer.svg",
+      "4": "/images/transaction-icon/light-dark/remittance-transfer/pdf/remittance-transfer.pdf",
+      "7": {
+       "1": {
+        "1": "https://dl3.sdb247.com"
+       },
+       "2": {
+        "2": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+        "3": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+        "4": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+        "5": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png",
+        "6": "/images/transaction-icon/light-dark/remittance-transfer/png/remittance-transfer.png"
+       },
+       "3": "/images/transaction-icon/light-dark/remittance-transfer/svg/remittance-transfer.svg",
+       "4": "/images/transaction-icon/light-dark/remittance-transfer/pdf/remittance-transfer.pdf"
+      }
+     },
+     "2": "انتقال به کارت"
+    },
+    "4": {
+     "1": {
+      "1": {
+       "1": "1000.0",
+       "15": "۱٬۰۰۰"
+      },
+      "2": {
+       "1": "IRR",
+       "15": "ریال"
+      },
+      "15": "۱٬۰۰۰ ریال"
+     },
+     "2": {
+      "1": {
+       "1": "145021.0",
+       "15": "۱۴۵٬۰۲۱"
+      },
+      "2": {
+       "1": "IRR",
+       "15": "ریال"
+      },
+      "15": "۱۴۵٬۰۲۱ ریال"
+     }
+    },
+    "5": {
+     "1": {
+      "1": {
+       "1": "6531406941",
+       "2": "263000000"
+      },
+      "2": {
+       "1": "۱۴۰۵/۸/۷",
+       "2": "۷ آبان ۱۴۰۵",
+       "3": "۷ آبان ۱۴۰۵",
+       "4": "پنجشنبه، ۷ آبان ۱۴۰۵",
+       "11": "امروز",
+       "12": "پنجشنبه، ۷ آبان ۱۴۰۵",
+       "14": "۱۴۰۵/۰۸"
+      },
+      "3": {
+       "1": "۱۲:۳۰",
+       "2": "۱۲:۳۰:۲۵",
+       "3": "۱۲:۳۰:۲۵ (‎+۳:۳۰ گرینویچ)",
+       "4": "۱۲:۳۰:۲۵ (وقت عادی ایران)"
+      }
+     },
+     "2": {
+      "1": {
+       "1": "6531406941",
+       "2": "263000000"
+      },
+      "2": {
+       "1": "۱۴۰۵/۸/۷",
+       "2": "۷ آبان ۱۴۰۵",
+       "3": "۷ آبان ۱۴۰۵",
+       "4": "پنجشنبه، ۷ آبان ۱۴۰۵",
+       "11": "امروز",
+       "12": "پنجشنبه، ۷ آبان ۱۴۰۵",
+       "14": "۱۴۰۵/۰۸"
+      },
+      "3": {
+       "1": "۱۲:۳۰",
+       "2": "۱۲:۳۰:۲۵",
+       "3": "۱۲:۳۰:۲۵ (‎+۳:۳۰ گرینویچ)",
+       "4": "۱۲:۳۰:۲۵ (وقت عادی ایران)"
+      }
+     }
+    },
+    "6": {
+     "1": "1",
+     "15": "بدهکار"
+    },
+    "7": {
+     "1": "1"
+    },
+    "21": "W61PHFierOjJ6xXpQrQeQ0gXPc6cCZ=="
+   }
+  ]
+ }
+}

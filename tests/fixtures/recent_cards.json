@@ -1,0 +1,84 @@
+{
+ "_note": "raw tree from example/output/cards.json",
+ "tree": {
+  "1": {
+   "1": null,
+   "2": "c6qIP3i4rGnbE7zw3PBD6YZqEe5BjYZP938I"
+  },
+  "3": {
+   "1": "0212108610197279",
+   "2": {
+    "1": "0950  55**  ****  5404",
+    "15": "‎۰۹۵۰  ۵۵**  ****  ۵۴۰۴"
+   },
+   "3": {
+    "1": "mellat",
+    "2": {
+     "1": {
+      "1": "https://dl.sdb247.com"
+     },
+     "3": "/images/bank/light/mellat/svg/mellat.svg",
+     "4": "/images/bank/light/mellat/pdf/mellat.pdf",
+     "7": {
+      "1": {
+       "1": "https://dl.sdb247.com"
+      },
+      "3": "/images/bank/dark/mellat/svg/mellat.svg",
+      "4": "/images/bank/dark/mellat/pdf/mellat.pdf"
+     }
+    },
+    "3": {
+     "1": {
+      "1": "https://dl.sdb247.com"
+     },
+     "3": "/images/bank/light/mellat/svg/mellat.svg",
+     "4": "/images/bank/light/mellat/pdf/mellat.pdf",
+     "7": {
+      "1": {
+       "1": "https://dl.sdb247.com"
+      },
+      "3": "/images/bank/dark/mellat/svg/mellat.svg",
+      "4": "/images/bank/dark/mellat/pdf/mellat.pdf"
+     }
+    },
+    "15": "بانک ملت"
+   },
+   "99": {
+    "1": "0212108610197279",
+    "2": {
+     "1": "mellat",
+     "2": {
+      "1": {
+       "1": "https://dl.sdb247.com"
+      },
+      "3": "/images/bank/light/mellat/svg/mellat.svg",
+      "4": "/images/bank/light/mellat/pdf/mellat.pdf",
+      "7": {
+       "1": {
+        "1": "https://dl.sdb247.com"
+       },
+       "3": "/images/bank/dark/mellat/svg/mellat.svg",
+       "4": "/images/bank/dark/mellat/pdf/mellat.pdf"
+      }
+     },
+     "3": {
+      "1": {
+       "1": "https://dl.sdb247.com"
+      },
+      "3": "/images/bank/light/mellat/svg/mellat.svg",
+      "4": "/images/bank/light/mellat/pdf/mellat.pdf",
+      "7": {
+       "1": {
+        "1": "https://dl.sdb247.com"
+       },
+       "3": "/images/bank/dark/mellat/svg/mellat.svg",
+       "4": "/images/bank/dark/mellat/pdf/mellat.pdf"
+      }
+     },
+     "15": "بانک ملت"
+    },
+    "15": "‎۰۲۱۲  ۱۰۸۶  ۱۰۱۹  ۷۲۷۹"
+   }
+  }
+ }
+}

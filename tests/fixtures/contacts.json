@@ -1,0 +1,486 @@
+{
+ "_note": "raw tree from example/output/contacts.json",
+ "tree": {
+  "1": {
+   "1": null,
+   "2": {
+    "b64": "h/Ftr9gku4D4VQ+xQbAX+Q=="
+   }
+  },
+  "3": [
+   {
+    "1": {
+     "2": {
+      "1": "0212108610197279",
+      "2": {
+       "1": "BKMTIRTH",
+       "2": {
+        "1": {
+         "1": "https://dl.sdb247.com"
+        },
+        "2": {
+         "2": "/images/bank/light/mellat/png/mellat.png",
+         "3": "/images/bank/light/mellat/png/mellat.png",
+         "4": "/images/bank/light/mellat/png/mellat.png",
+         "5": "/images/bank/light/mellat/png/mellat.png",
+         "6": "/images/bank/light/mellat/png/mellat.png"
+        },
+        "3": "/images/bank/light/mellat/svg/mellat.svg",
+        "4": "/images/bank/light/mellat/pdf/mellat.pdf",
+        "7": {
+         "1": {
+          "1": "https://dl.sdb247.com"
+         },
+         "2": {
+          "2": "/images/bank/dark/mellat/png/mellat.png",
+          "3": "/images/bank/dark/mellat/png/mellat.png",
+          "4": "/images/bank/dark/mellat/png/mellat.png",
+          "5": "/images/bank/dark/mellat/png/mellat.png",
+          "6": "/images/bank/dark/mellat/png/mellat.png"
+         },
+         "3": "/images/bank/dark/mellat/svg/mellat.svg",
+         "4": "/images/bank/dark/mellat/pdf/mellat.pdf"
+        }
+       },
+       "3": {
+        "1": {
+         "1": "https://dl.sdb247.com"
+        },
+        "2": {
+         "2": "/images/bank/light/mellat/png/mellat.png",
+         "3": "/images/bank/light/mellat/png/mellat.png",
+         "4": "/images/bank/light/mellat/png/mellat.png",
+         "5": "/images/bank/light/mellat/png/mellat.png",
+         "6": "/images/bank/light/mellat/png/mellat.png"
+        },
+        "3": "/images/bank/light/mellat/svg/mellat.svg",
+        "4": "/images/bank/light/mellat/pdf/mellat.pdf",
+        "7": {
+         "1": {
+          "1": "https://dl.sdb247.com"
+         },
+         "2": {
+          "2": "/images/bank/dark/mellat/png/mellat.png",
+          "3": "/images/bank/dark/mellat/png/mellat.png",
+          "4": "/images/bank/dark/mellat/png/mellat.png",
+          "5": "/images/bank/dark/mellat/png/mellat.png",
+          "6": "/images/bank/dark/mellat/png/mellat.png"
+         },
+         "3": "/images/bank/dark/mellat/svg/mellat.svg",
+         "4": "/images/bank/dark/mellat/pdf/mellat.pdf"
+        }
+       },
+       "15": "بانک ملت"
+      },
+      "14": "0212  1086  1019  7279",
+      "15": "‎۰۲۱۲  ۱۰۸۶  ۱۰۱۹  ۷۲۷۹"
+     },
+     "14": {
+      "1": "BKMTIRTH",
+      "2": {
+       "1": {
+        "1": "https://dl.sdb247.com"
+       },
+       "2": {
+        "2": "/images/bank/light/mellat/png/mellat.png",
+        "3": "/images/bank/light/mellat/png/mellat.png",
+        "4": "/images/bank/light/mellat/png/mellat.png",
+        "5": "/images/bank/light/mellat/png/mellat.png",
+        "6": "/images/bank/light/mellat/png/mellat.png"
+       },
+       "3": "/images/bank/light/mellat/svg/mellat.svg",
+       "4": "/images/bank/light/mellat/pdf/mellat.pdf",
+       "7": {
+        "1": {
+         "1": "https://dl.sdb247.com"
+        },
+        "2": {
+         "2": "/images/bank/dark/mellat/png/mellat.png",
+         "3": "/images/bank/dark/mellat/png/mellat.png",
+         "4": "/images/bank/dark/mellat/png/mellat.png",
+         "5": "/images/bank/dark/mellat/png/mellat.png",
+         "6": "/images/bank/dark/mellat/png/mellat.png"
+        },
+        "3": "/images/bank/dark/mellat/svg/mellat.svg",
+        "4": "/images/bank/dark/mellat/pdf/mellat.pdf"
+       }
+      },
+      "3": {
+       "1": {
+        "1": "https://dl.sdb247.com"
+       },
+       "2": {
+        "2": "/images/bank/light/mellat/png/mellat.png",
+        "3": "/images/bank/light/mellat/png/mellat.png",
+        "4": "/images/bank/light/mellat/png/mellat.png",
+        "5": "/images/bank/light/mellat/png/mellat.png",
+        "6": "/images/bank/light/mellat/png/mellat.png"
+       },
+       "3": "/images/bank/light/mellat/svg/mellat.svg",
+       "4": "/images/bank/light/mellat/pdf/mellat.pdf",
+       "7": {
+        "1": {
+         "1": "https://dl.sdb247.com"
+        },
+        "2": {
+         "2": "/images/bank/dark/mellat/png/mellat.png",
+         "3": "/images/bank/dark/mellat/png/mellat.png",
+         "4": "/images/bank/dark/mellat/png/mellat.png",
+         "5": "/images/bank/dark/mellat/png/mellat.png",
+         "6": "/images/bank/dark/mellat/png/mellat.png"
+        },
+        "3": "/images/bank/dark/mellat/svg/mellat.svg",
+        "4": "/images/bank/dark/mellat/pdf/mellat.pdf"
+       }
+      },
+      "15": "بانک ملت"
+     },
+     "15": "‎۰۲۱۲  ۱۰۸۶  ۱۰۱۹  ۷۲۷۹"
+    },
+    "2": {
+     "3": "z1 نام نمونه ",
+     "6": {
+      "1": {
+       "1": "https://dl.sdb247.com"
+      },
+      "2": {
+       "2": "/images/avatar/blu/light/unknown/png/unknown.png?v=87657f9",
+       "3": "/images/avatar/blu/light/unknown/png/unknown.png?v=87657f9",
+       "4": "/images/avatar/blu/light/unknown/png/unknown.png?v=87657f9",
+       "5": "/images/avatar/blu/light/unknown/png/unknown.png?v=87657f9",
+       "6": "/images/avatar/blu/light/unknown/png/unknown.png?v=87657f9"
+      },
+      "7": {
+       "1": {
+        "1": "https://dl.sdb247.com"
+       },
+       "2": {
+        "2": "/images/avatar/blu/dark/unknown/png/unknown.png?v=14aca6f",
+        "3": "/images/avatar/blu/dark/unknown/png/unknown.png?v=14aca6f",
+        "4": "/images/avatar/blu/dark/unknown/png/unknown.png?v=14aca6f",
+        "5": "/images/avatar/blu/dark/unknown/png/unknown.png?v=14aca6f",
+        "6": "/images/avatar/blu/dark/unknown/png/unknown.png?v=14aca6f"
+       }
+      }
+     }
+    }
+   },
+   {
+    "1": {
+     "2": {
+      "1": "7604760463775054",
+      "2": {
+       "1": "BKMTIRTH",
+       "2": {
+        "1": {
+         "1": "https://dl.sdb247.com"
+        },
+        "2": {
+         "2": "/images/bank/light/mellat/png/mellat.png",
+         "3": "/images/bank/light/mellat/png/mellat.png",
+         "4": "/images/bank/light/mellat/png/mellat.png",
+         "5": "/images/bank/light/mellat/png/mellat.png",
+         "6": "/images/bank/light/mellat/png/mellat.png"
+        },
+        "3": "/images/bank/light/mellat/svg/mellat.svg",
+        "4": "/images/bank/light/mellat/pdf/mellat.pdf",
+        "7": {
+         "1": {
+          "1": "https://dl.sdb247.com"
+         },
+         "2": {
+          "2": "/images/bank/dark/mellat/png/mellat.png",
+          "3": "/images/bank/dark/mellat/png/mellat.png",
+          "4": "/images/bank/dark/mellat/png/mellat.png",
+          "5": "/images/bank/dark/mellat/png/mellat.png",
+          "6": "/images/bank/dark/mellat/png/mellat.png"
+         },
+         "3": "/images/bank/dark/mellat/svg/mellat.svg",
+         "4": "/images/bank/dark/mellat/pdf/mellat.pdf"
+        }
+       },
+       "3": {
+        "1": {
+         "1": "https://dl.sdb247.com"
+        },
+        "2": {
+         "2": "/images/bank/light/mellat/png/mellat.png",
+         "3": "/images/bank/light/mellat/png/mellat.png",
+         "4": "/images/bank/light/mellat/png/mellat.png",
+         "5": "/images/bank/light/mellat/png/mellat.png",
+         "6": "/images/bank/light/mellat/png/mellat.png"
+        },
+        "3": "/images/bank/light/mellat/svg/mellat.svg",
+        "4": "/images/bank/light/mellat/pdf/mellat.pdf",
+        "7": {
+         "1": {
+          "1": "https://dl.sdb247.com"
+         },
+         "2": {
+          "2": "/images/bank/dark/mellat/png/mellat.png",
+          "3": "/images/bank/dark/mellat/png/mellat.png",
+          "4": "/images/bank/dark/mellat/png/mellat.png",
+          "5": "/images/bank/dark/mellat/png/mellat.png",
+          "6": "/images/bank/dark/mellat/png/mellat.png"
+         },
+         "3": "/images/bank/dark/mellat/svg/mellat.svg",
+         "4": "/images/bank/dark/mellat/pdf/mellat.pdf"
+        }
+       },
+       "15": "بانک ملت"
+      },
+      "14": "7604  7604  6377  5054",
+      "15": "‎۷۶۰۴  ۷۶۰۴  ۶۳۷۷  ۵۰۵۴"
+     },
+     "14": {
+      "1": "BKMTIRTH",
+      "2": {
+       "1": {
+        "1": "https://dl.sdb247.com"
+       },
+       "2": {
+        "2": "/images/bank/light/mellat/png/mellat.png",
+        "3": "/images/bank/light/mellat/png/mellat.png",
+        "4": "/images/bank/light/mellat/png/mellat.png",
+        "5": "/images/bank/light/mellat/png/mellat.png",
+        "6": "/images/bank/light/mellat/png/mellat.png"
+       },
+       "3": "/images/bank/light/mellat/svg/mellat.svg",
+       "4": "/images/bank/light/mellat/pdf/mellat.pdf",
+       "7": {
+        "1": {
+         "1": "https://dl.sdb247.com"
+        },
+        "2": {
+         "2": "/images/bank/dark/mellat/png/mellat.png",
+         "3": "/images/bank/dark/mellat/png/mellat.png",
+         "4": "/images/bank/dark/mellat/png/mellat.png",
+         "5": "/images/bank/dark/mellat/png/mellat.png",
+         "6": "/images/bank/dark/mellat/png/mellat.png"
+        },
+        "3": "/images/bank/dark/mellat/svg/mellat.svg",
+        "4": "/images/bank/dark/mellat/pdf/mellat.pdf"
+       }
+      },
+      "3": {
+       "1": {
+        "1": "https://dl.sdb247.com"
+       },
+       "2": {
+        "2": "/images/bank/light/mellat/png/mellat.png",
+        "3": "/images/bank/light/mellat/png/mellat.png",
+        "4": "/images/bank/light/mellat/png/mellat.png",
+        "5": "/images/bank/light/mellat/png/mellat.png",
+        "6": "/images/bank/light/mellat/png/mellat.png"
+       },
+       "3": "/images/bank/light/mellat/svg/mellat.svg",
+       "4": "/images/bank/light/mellat/pdf/mellat.pdf",
+       "7": {
+        "1": {
+         "1": "https://dl.sdb247.com"
+        },
+        "2": {
+         "2": "/images/bank/dark/mellat/png/mellat.png",
+         "3": "/images/bank/dark/mellat/png/mellat.png",
+         "4": "/images/bank/dark/mellat/png/mellat.png",
+         "5": "/images/bank/dark/mellat/png/mellat.png",
+         "6": "/images/bank/dark/mellat/png/mellat.png"
+        },
+        "3": "/images/bank/dark/mellat/svg/mellat.svg",
+        "4": "/images/bank/dark/mellat/pdf/mellat.pdf"
+       }
+      },
+      "15": "بانک ملت"
+     },
+     "15": "‎۷۶۰۴  ۷۶۰۴  ۶۳۷۷  ۵۰۵۴"
+    },
+    "2": {
+     "3": "z% نﻫمﺍ   ﻧﻣﻭﻧﻪﯽ ",
+     "6": {
+      "1": {
+       "1": "https://dl.sdb247.com"
+      },
+      "2": {
+       "2": "/images/avatar/blu/light/unknown/png/unknown.png?v=87657f9",
+       "3": "/images/avatar/blu/light/unknown/png/unknown.png?v=87657f9",
+       "4": "/images/avatar/blu/light/unknown/png/unknown.png?v=87657f9",
+       "5": "/images/avatar/blu/light/unknown/png/unknown.png?v=87657f9",
+       "6": "/images/avatar/blu/light/unknown/png/unknown.png?v=87657f9"
+      },
+      "7": {
+       "1": {
+        "1": "https://dl.sdb247.com"
+       },
+       "2": {
+        "2": "/images/avatar/blu/dark/unknown/png/unknown.png?v=14aca6f",
+        "3": "/images/avatar/blu/dark/unknown/png/unknown.png?v=14aca6f",
+        "4": "/images/avatar/blu/dark/unknown/png/unknown.png?v=14aca6f",
+        "5": "/images/avatar/blu/dark/unknown/png/unknown.png?v=14aca6f",
+        "6": "/images/avatar/blu/dark/unknown/png/unknown.png?v=14aca6f"
+       }
+      }
+     }
+    }
+   },
+   {
+    "1": {
+     "3": {
+      "1": "KbBl1JxtiQ8wM5CbIqfRgs38yk",
+      "2": {
+       "1": "SABCIRTHBLU",
+       "2": {
+        "1": {
+         "1": "https://dl.sdb247.com"
+        },
+        "2": {
+         "2": "/images/bank/light/blubank/png/blubank.png",
+         "3": "/images/bank/light/blubank/png/blubank.png",
+         "4": "/images/bank/light/blubank/png/blubank.png",
+         "5": "/images/bank/light/blubank/png/blubank.png",
+         "6": "/images/bank/light/blubank/png/blubank.png"
+        },
+        "3": "/images/bank/light/blubank/svg/blubank.svg",
+        "4": "/images/bank/light/blubank/pdf/blubank.pdf",
+        "7": {
+         "1": {
+          "1": "https://dl.sdb247.com"
+         },
+         "2": {
+          "2": "/images/bank/dark/blubank/png/blubank.png",
+          "3": "/images/bank/dark/blubank/png/blubank.png",
+          "4": "/images/bank/dark/blubank/png/blubank.png",
+          "5": "/images/bank/dark/blubank/png/blubank.png",
+          "6": "/images/bank/dark/blubank/png/blubank.png"
+         },
+         "3": "/images/bank/dark/blubank/svg/blubank.svg",
+         "4": "/images/bank/dark/blubank/pdf/blubank.pdf"
+        }
+       },
+       "3": {
+        "1": {
+         "1": "https://dl.sdb247.com"
+        },
+        "2": {
+         "2": "/images/bank/light/blubank/png/blubank.png",
+         "3": "/images/bank/light/blubank/png/blubank.png",
+         "4": "/images/bank/light/blubank/png/blubank.png",
+         "5": "/images/bank/light/blubank/png/blubank.png",
+         "6": "/images/bank/light/blubank/png/blubank.png"
+        },
+        "3": "/images/bank/light/blubank/svg/blubank.svg",
+        "4": "/images/bank/light/blubank/pdf/blubank.pdf",
+        "7": {
+         "1": {
+          "1": "https://dl.sdb247.com"
+         },
+         "2": {
+          "2": "/images/bank/dark/blubank/png/blubank.png",
+          "3": "/images/bank/dark/blubank/png/blubank.png",
+          "4": "/images/bank/dark/blubank/png/blubank.png",
+          "5": "/images/bank/dark/blubank/png/blubank.png",
+          "6": "/images/bank/dark/blubank/png/blubank.png"
+         },
+         "3": "/images/bank/dark/blubank/svg/blubank.svg",
+         "4": "/images/bank/dark/blubank/pdf/blubank.pdf"
+        }
+       },
+       "15": "بلوبانک"
+      },
+      "14": "IR - 04 6503 5852 7460 2583 9933 67",
+      "15": "‎IR - ۰۴ ۶۵۰۳ ۵۸۵۲ ۷۴۶۰ ۲۵۸۳ ۹۹۳۳ ۶۷"
+     },
+     "14": {
+      "1": "SABCIRTHBLU",
+      "2": {
+       "1": {
+        "1": "https://dl.sdb247.com"
+       },
+       "2": {
+        "2": "/images/bank/light/blubank/png/blubank.png",
+        "3": "/images/bank/light/blubank/png/blubank.png",
+        "4": "/images/bank/light/blubank/png/blubank.png",
+        "5": "/images/bank/light/blubank/png/blubank.png",
+        "6": "/images/bank/light/blubank/png/blubank.png"
+       },
+       "3": "/images/bank/light/blubank/svg/blubank.svg",
+       "4": "/images/bank/light/blubank/pdf/blubank.pdf",
+       "7": {
+        "1": {
+         "1": "https://dl.sdb247.com"
+        },
+        "2": {
+         "2": "/images/bank/dark/blubank/png/blubank.png",
+         "3": "/images/bank/dark/blubank/png/blubank.png",
+         "4": "/images/bank/dark/blubank/png/blubank.png",
+         "5": "/images/bank/dark/blubank/png/blubank.png",
+         "6": "/images/bank/dark/blubank/png/blubank.png"
+        },
+        "3": "/images/bank/dark/blubank/svg/blubank.svg",
+        "4": "/images/bank/dark/blubank/pdf/blubank.pdf"
+       }
+      },
+      "3": {
+       "1": {
+        "1": "https://dl.sdb247.com"
+       },
+       "2": {
+        "2": "/images/bank/light/blubank/png/blubank.png",
+        "3": "/images/bank/light/blubank/png/blubank.png",
+        "4": "/images/bank/light/blubank/png/blubank.png",
+        "5": "/images/bank/light/blubank/png/blubank.png",
+        "6": "/images/bank/light/blubank/png/blubank.png"
+       },
+       "3": "/images/bank/light/blubank/svg/blubank.svg",
+       "4": "/images/bank/light/blubank/pdf/blubank.pdf",
+       "7": {
+        "1": {
+         "1": "https://dl.sdb247.com"
+        },
+        "2": {
+         "2": "/images/bank/dark/blubank/png/blubank.png",
+         "3": "/images/bank/dark/blubank/png/blubank.png",
+         "4": "/images/bank/dark/blubank/png/blubank.png",
+         "5": "/images/bank/dark/blubank/png/blubank.png",
+         "6": "/images/bank/dark/blubank/png/blubank.png"
+        },
+        "3": "/images/bank/dark/blubank/svg/blubank.svg",
+        "4": "/images/bank/dark/blubank/pdf/blubank.pdf"
+       }
+      },
+      "15": "بلوبانک"
+     },
+     "15": "‎IR - ۰۴ ۶۵۰۳ ۵۸۵۲ ۷۴۶۰ ۲۵۸۳ ۹۹۳۳ ۶۷"
+    },
+    "2": {
+     "3": {
+      "15": "سارا نمونه"
+     },
+     "6": {
+      "1": {
+       "1": "https://dl.sdb247.com"
+      },
+      "2": {
+       "2": "/images/avatar/blu/light/woman/png/woman.png?v=189078b",
+       "3": "/images/avatar/blu/light/woman/png/woman.png?v=189078b",
+       "4": "/images/avatar/blu/light/woman/png/woman.png?v=189078b",
+       "5": "/images/avatar/blu/light/woman/png/woman.png?v=189078b",
+       "6": "/images/avatar/blu/light/woman/png/woman.png?v=189078b"
+      },
+      "7": {
+       "1": {
+        "1": "https://dl.sdb247.com"
+       },
+       "2": {
+        "2": "/images/avatar/blu/dark/woman/png/woman.png?v=06dd280",
+        "3": "/images/avatar/blu/dark/woman/png/woman.png?v=06dd280",
+        "4": "/images/avatar/blu/dark/woman/png/woman.png?v=06dd280",
+        "5": "/images/avatar/blu/dark/woman/png/woman.png?v=06dd280",
+        "6": "/images/avatar/blu/dark/woman/png/woman.png?v=06dd280"
+       }
+      }
+     }
+    }
+   }
+  ]
+ }
+}

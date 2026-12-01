@@ -1,0 +1,88 @@
+{
+ "_note": "raw tree from example/output/internet_recent-phones.json",
+ "tree": {
+  "3": [
+   {
+    "1": "\nJblubank://mobile-payment/internet-package?operator=MCI&simCardType=PREPAID",
+    "2": {
+     "1": "83413513293",
+     "2": "+540192530692",
+     "3": "۸۳۴۱۳۵۱۳۲۹۳",
+     "15": "‏‎۱۱۰۴ ۴۵۲ ۹۱۱۷"
+    },
+    "3": "همراه اول",
+    "4": {
+     "1": "همراه اول",
+     "3": {
+      "1": {
+       "1": "https://dl.sdb247.com"
+      },
+      "3": "/images/bill/light/mci-v2/svg/mci-v2.svg",
+      "4": "/images/bill/light/mci-v2/pdf/mci-v2.pdf",
+      "7": {
+       "1": {
+        "1": "https://dl.sdb247.com"
+       },
+       "3": "/images/bill/dark/mci-v2/svg/mci-v2.svg",
+       "4": "/images/bill/dark/mci-v2/pdf/mci-v2.pdf"
+      }
+     }
+    }
+   },
+   {
+    "1": "\nOblubank://mobile-payment/internet-package?operator=SAMANTEL&simCardType=PREPAID",
+    "2": {
+     "1": "57677496175",
+     "2": "+998931962981",
+     "3": "۵۷۶۷۷۴۹۶۱۷۵",
+     "15": "‏‎۵۷۶۷ ۷۴۹ ۶۱۷۵"
+    },
+    "3": "سامانتل",
+    "4": {
+     "1": "سامانتل",
+     "3": {
+      "1": {
+       "1": "https://dl.sdb247.com"
+      },
+      "3": "/images/bill/light/samantel/svg/samantel.svg",
+      "4": "/images/bill/light/samantel/pdf/samantel.pdf",
+      "7": {
+       "1": {
+        "1": "https://dl.sdb247.com"
+       },
+       "3": "/images/bill/dark/samantel/svg/samantel.svg",
+       "4": "/images/bill/dark/samantel/pdf/samantel.pdf"
+      }
+     }
+    }
+   },
+   {
+    "1": "\nJblubank://mobile-payment/internet-package?operator=MCI&simCardType=PREPAID",
+    "2": {
+     "1": "15457487447",
+     "2": "+212713980541",
+     "3": "۱۵۴۵۷۴۸۷۴۴۷",
+     "15": "‏‎۱۵۴۵ ۷۴۸ ۷۴۴۷"
+    },
+    "3": "همراه اول",
+    "4": {
+     "1": "همراه اول",
+     "3": {
+      "1": {
+       "1": "https://dl.sdb247.com"
+      },
+      "3": "/images/bill/light/mci-v2/svg/mci-v2.svg",
+      "4": "/images/bill/light/mci-v2/pdf/mci-v2.pdf",
+      "7": {
+       "1": {
+        "1": "https://dl.sdb247.com"
+       },
+       "3": "/images/bill/dark/mci-v2/svg/mci-v2.svg",
+       "4": "/images/bill/dark/mci-v2/pdf/mci-v2.pdf"
+      }
+     }
+    }
+   }
+  ]
+ }
+}
