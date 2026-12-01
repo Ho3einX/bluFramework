@@ -45,8 +45,6 @@ gateway's own protocol directly: HTTP/2, raw protobuf bodies, an ECDH P-256
 session key, AES-256-GCM sealed secrets and a detached JWS on every call. There
 is no browser, no scraping and no helper server.
 
-It is a clean-room reimplementation of the behaviour documented by the public
-[`blu-api`](https://github.com/ErfanRayan2/blu-api) project, whose Python
 package only calls a Node.js server. The protocol notes are in
 [docs/PROTOCOL.md](docs/PROTOCOL.md) and the route-by-route mapping is in
 [docs/COVERAGE.md](docs/COVERAGE.md).
