@@ -100,6 +100,7 @@ class AuthManager:
         self._engine = engine
         self._store = store
         self._account = account
+        self._explicit_account = account is not None
         self._password_provider = password_provider
         self._rand = rand
         self._clock = clock
@@ -207,8 +208,9 @@ class AuthManager:
         if not username or not password:
             raise AuthError("username and password are required")
         await self.load()
-        if self._account is None:
+        if not self._explicit_account and self._account != username:
             self._account = username
+            self._state = None
         return await self._login(username, password)
 
     async def _login(self, username: str, password: str) -> LoginResult:

@@ -132,3 +132,22 @@ async def test_request_shapes(trusted_gateway: FakeGateway, client_factory: Fact
         assert app.integer(11, 3, 1) == 17
         assert app.integer(8, 999, 1) == 3
         assert len(app.bytes_at(1) or b"") == 16
+
+
+async def test_multiple_accounts_in_one_store(client_factory: Factory) -> None:
+    store = SessionStore(MemoryBackend())
+    alice = FakeGateway(username="alice", trusted=True)
+    bob = FakeGateway(username="bob", trusted=True)
+    async with client_factory(alice, store) as first:
+        await first.auth.login("alice", alice.password)
+        alice_device = (await first.auth.status()).device_id
+    async with client_factory(bob, store) as second:
+        await second.auth.login("bob", bob.password)
+        bob_device = (await second.auth.status()).device_id
+    assert store.accounts() == ["alice", "bob"]
+    stored_alice = store.load("alice")
+    assert stored_alice is not None and stored_alice.device_id == alice_device
+    assert alice_device != bob_device
+    async with client_factory(alice, store, account="alice") as again:
+        status = await again.auth.status()
+        assert status.username == "alice" and status.token_fresh
