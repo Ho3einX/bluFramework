@@ -93,7 +93,7 @@ async def test_service_group_and_parser(blu: AsyncBlu) -> None:
     assert codes[0] == "SABCIRTHBJR"
     blu.remove_plugin("extras")
     with pytest.raises(AttributeError):
-        getattr(blu.ext, "stats")
+        _ = blu.ext.stats
     with pytest.raises(LookupError):
         await blu.raw.call("general/banks/list", parse=True)
 
