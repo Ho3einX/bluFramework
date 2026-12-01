@@ -127,9 +127,7 @@ async def test_untrusted_renewal_raises(blu: AsyncBlu, trusted_gateway: FakeGate
 async def test_password_not_kept_when_disabled(
     trusted_gateway: FakeGateway, client_factory: Factory
 ) -> None:
-    async with client_factory(
-        trusted_gateway, settings={"keep_password_in_memory": False}
-    ) as blu:
+    async with client_factory(trusted_gateway, settings={"keep_password_in_memory": False}) as blu:
         await blu.auth.login(trusted_gateway.username, trusted_gateway.password)
         _expire(blu)
         with pytest.raises(ReauthenticationRequired):

@@ -8,11 +8,11 @@
     "trait_value": "sample"
    },
    {
-    "trait_key": "CE4mpX6L2LJ4Icbw5B",
+    "trait_key": "device_platform_os",
     "trait_value": "WEB"
    },
    {
-    "trait_key": "3mqhtQOi93UxupKT9JgSk8Z",
+    "trait_key": "device_platform_version",
     "trait_value": "17.5"
    }
   ]

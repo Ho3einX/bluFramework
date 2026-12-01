@@ -25,9 +25,7 @@ async def test_read_retries_on_503(blu: AsyncBlu, trusted_gateway: FakeGateway) 
     assert trusted_gateway.count("general/banks/list") == 3
 
 
-async def test_read_gives_up_after_max_retries(
-    blu: AsyncBlu, trusted_gateway: FakeGateway
-) -> None:
+async def test_read_gives_up_after_max_retries(blu: AsyncBlu, trusted_gateway: FakeGateway) -> None:
     trusted_gateway.on("general/banks/list", unavailable, unavailable, unavailable)
     with pytest.raises(ServerSideError) as info:
         await blu.banks.list()
@@ -52,9 +50,7 @@ async def test_500_is_not_retried(blu: AsyncBlu, trusted_gateway: FakeGateway) -
     assert trusted_gateway.count("general/banks/list") == 1
 
 
-async def test_key_exchange_is_not_retried(
-    trusted_gateway: FakeGateway, client_factory
-) -> None:
+async def test_key_exchange_is_not_retried(trusted_gateway: FakeGateway, client_factory) -> None:
     trusted_gateway.on("session/key-exchange", timeout)
     async with client_factory(trusted_gateway) as blu:
         with pytest.raises(AmbiguousRequestError):

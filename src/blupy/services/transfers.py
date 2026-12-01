@@ -199,7 +199,7 @@ class TransferService(Service):
             currency="IRR",
             source=src,
             destination=destination,
-            destination_owner=owner.name.strip() if owner.name else None,
+            destination_owner=owner.name,
             destination_bank_name=owner.bank_name,
             method=chosen,
             available_methods=tuple(available),

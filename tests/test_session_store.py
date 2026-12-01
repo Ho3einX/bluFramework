@@ -144,12 +144,11 @@ def test_store_selection(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Non
     monkeypatch.setattr(store_module, "keyring_usable", lambda: False)
     with pytest.raises(PassphraseRequiredError):
         SessionStore.from_config(BluConfig(data_dir=str(tmp_path)))
-    store = SessionStore.from_config(
-        BluConfig(data_dir=str(tmp_path), session_passphrase="pw")
-    )
+    store = SessionStore.from_config(BluConfig(data_dir=str(tmp_path), session_passphrase="pw"))
     assert isinstance(store.backend, EncryptedFileBackend)
-    assert isinstance(SessionStore.from_config(BluConfig(session_backend="memory")).backend,
-                      MemoryBackend)
+    assert isinstance(
+        SessionStore.from_config(BluConfig(session_backend="memory")).backend, MemoryBackend
+    )
     with pytest.raises(SessionStoreError):
         SessionStore.from_config(BluConfig(data_dir=str(tmp_path), session_backend="keyring"))
     assert os.path.isdir(tmp_path) is True

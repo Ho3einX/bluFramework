@@ -9,7 +9,7 @@ from ..core.blocks import ProfileScope
 from ..core.protobuf import Message
 from ..utils import masking
 from ..utils.masking import CardNumber, Iban
-from .common import LabeledValue, Money
+from .common import LabeledValue, Money, clean
 
 METHOD_NAMES = {
     1: "blu-to-blu",
@@ -238,7 +238,7 @@ class SavedDestination:
             iban=masking.iban(msg.text(1, 3, 1)),
             bank_code=msg.text(1, 2, 2, 1) or msg.text(1, 14, 1),
             bank_name=msg.text(1, 2, 2, 15) or msg.text(1, 14, 15),
-            name=msg.text(2, 3, 15),
+            name=clean(msg.text(2, 3, 15)),
             formatted=msg.text(1, 15),
             raw=msg,
         )

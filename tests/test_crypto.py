@@ -26,7 +26,10 @@ from blupy.exceptions import CryptoError
 def test_aes_gcm_known_answer_empty_plaintext() -> None:
     key = bytes(32)
     nonce = bytes(12)
-    assert seal(key, b"", nonce).hex() == "000000000000000000000000" + "530f8afbc74536b9a963b4f1c4cb738b"
+    assert (
+        seal(key, b"", nonce).hex()
+        == "000000000000000000000000" + "530f8afbc74536b9a963b4f1c4cb738b"
+    )
 
 
 def test_aes_gcm_known_answer_zero_block() -> None:
@@ -93,8 +96,7 @@ def test_detached_jws_known_answer() -> None:
     assert signature == base64.urlsafe_b64encode(mac).rstrip(b"=").decode()
     assert token == (
         "eyJhbGciOiJIUzI1NiIsImtpZCI6ImtpZC0xIiwiY3JpdCI6WyJiNjQiXSwiYjY0IjpmYWxzZSwicmVxdWVzdElk"
-        "IjoiMTExMTExMTEtMjIyMi0zMzMzLTQ0NDQtNTU1NTU1NTU1NTU1In0.."
-        + signature
+        "IjoiMTExMTExMTEtMjIyMi0zMzMzLTQ0NDQtNTU1NTU1NTU1NTU1In0.." + signature
     )
     assert verify_detached(key, token, payload)["requestId"].startswith("1111")
     with pytest.raises(CryptoError):

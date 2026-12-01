@@ -20,6 +20,14 @@ def decimal_or_none(text: str | None) -> Decimal | None:
         return None
 
 
+def clean(text: str | None) -> str | None:
+    """Strip surrounding whitespace (including no-break spaces); empty becomes ``None``."""
+    if text is None:
+        return None
+    stripped = text.strip()
+    return stripped or None
+
+
 @dataclass(frozen=True)
 class Money:
     """An amount as the gateway reports it.

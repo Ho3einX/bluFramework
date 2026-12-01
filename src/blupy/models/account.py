@@ -9,7 +9,7 @@ from decimal import Decimal
 from ..core.protobuf import Message
 from ..utils import masking
 from ..utils.masking import AccountNumber, CardNumber, Iban, PhoneNumber
-from .common import Money
+from .common import Money, clean
 
 PROFILE_TYPES = {1: "personal", 2: "personal-business", 3: "legal"}
 
@@ -207,6 +207,6 @@ class Owner:
             bank_code=bank,
             bank_name=bank_name,
             formatted=formatted,
-            name=reply.text(2, 2, 3, 15),
+            name=clean(reply.text(2, 2, 3, 15)),
             raw=reply,
         )

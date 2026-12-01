@@ -192,7 +192,7 @@ class FakeGateway:
         url = request.url.path
         prefix = "/openapi/"
         assert url.startswith(prefix), url
-        version, path = url[len(prefix):].split("/", 1)
+        version, path = url[len(prefix) :].split("/", 1)
         body = await request.aread()
         record = Recorded(path=path, version=version, headers=dict(request.headers), body=body)
         self.requests.append(record)
@@ -245,13 +245,20 @@ class FakeGateway:
             return httpx.Response(400, json={"code": 400, "message": "bad credentials"})
         if self.trusted or self.current_device in self.trusted_devices:
             self.token = make_jwt(self.token_ttl)
-            return httpx.Response(200, content=Writer().message(2, Writer().text(3, self.token)).build())
+            return httpx.Response(
+                200, content=Writer().message(2, Writer().text(3, self.token)).build()
+            )
         otp_request = base64.b64encode(Writer().text(1, "otp-request-1").build()).decode()
         uri = f"blubank://otp?otp_request={quote(otp_request)}&x=1"
         reply = (
             Writer()
-            .message(2, Writer().message(1, Writer().varint(1, 1700000000))
-                     .message(2, Writer().varint(1, 1700000120)).text(3, "otp-session"))
+            .message(
+                2,
+                Writer()
+                .message(1, Writer().varint(1, 1700000000))
+                .message(2, Writer().varint(1, 1700000120))
+                .text(3, "otp-session"),
+            )
             .message(5, Writer().text(1, uri))
             .build()
         )
@@ -325,9 +332,13 @@ class FakeGateway:
         wrapped = Writer().bytes(1, sealed).build()
         return (
             Writer()
-            .message(2, Writer().text(1, window["otpRequest"])
-                     .message(2, Writer().varint(1, window["validFrom"]))
-                     .message(3, Writer().varint(1, window["expiresIn"])))
+            .message(
+                2,
+                Writer()
+                .text(1, window["otpRequest"])
+                .message(2, Writer().varint(1, window["validFrom"]))
+                .message(3, Writer().varint(1, window["expiresIn"])),
+            )
             .message(3, wrapped)
             .build()
         )
